@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite | Guía, Modos de Juego y Noticias</title>
+    <style>
+        /* Reset y estilos generales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+            background-color: #120e29;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Encabezado Principal */
+        header {
+            background: linear-gradient(135deg, #7b2cbf, #3a0ca3);
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 5px solid #00f5d4;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #f72585;
+            font-weight: bold;
+            background-color: rgba(0,0,0,0.3);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+
+        /* Navegación */
+        nav {
+            background-color: #1a153b;
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #00f5d4;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f72585;
+            text-decoration: underline;
+        }
+
+        /* Contenedor de contenido */
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilo de Secciones */
+        section {
+            background-color: #1d1841;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #3a0ca3;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            color: #00f5d4;
+            font-size: 2rem;
+            border-bottom: 3px solid #f72585;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #d8d6e3;
+        }
+
+        /* Tarjetas de Modos de Juego (Grid) */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #282157;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid #f72585;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        /* Elementos Visuales e Imágenes */
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .img-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #00f5d4;
+            box-shadow: 0 0 15px rgba(0, 245, 212, 0.3);
+        }
+
+        /* Listas */
+        ul {
+            list-style-type: square;
+            margin-left: 25px;
+            color: #d8d6e3;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Enlaces externos */
+        .links-list a {
+            color: #00f5d4;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .links-list a:hover {
+            text-decoration: underline;
+            color: #f72585;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a153b;
+            color: #8b85b1;
+            border-top: 3px solid #3a0ca3;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado de la página -->
+    <header>
+        <h1>Fortnite</h1>
+        <p>¡Prepárate para la Batalla!</p>
+    </header>
+
+    <!-- Navegación Principal -->
+    <nav>
+        <a href="#introduccion">¿Qué es?</a>
+        <a href="#modos">Modos de Juego</a>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#enlaces">Enlaces Oficiales</a>
+    </nav>
+
+    <!-- Contenedor de Secciones -->
+    <div class="container">
+
+        <!-- Sección 1: Introducción -->
+        <section id="introduccion">
+            <h2>¿Qué es Fortnite?</h2>
+            <p><strong>Fortnite</strong> es un videojuego desarrollado por la empresa <strong>Epic Games</strong> y lanzado en el año 2017. Se ha convertido en uno de los fenómenos culturales y de entretenimiento más grandes del mundo gracias a su estilo visual dinámico, eventos en vivo y constantes actualizaciones.</p>
+            
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1589241062272-c0a000072dfa?auto=format&fit=crop&w=800&q=80" alt="Control de videojuegos con iluminación gamer">
+            </div>
+
+            <p>El juego destaca por combinar mecánicas de disparo en tercera persona con la capacidad única de construir estructuras (paredes, rampas y techos) en tiempo real para defenderse o atacar a los rivales.</p>
+        </section>
+
+        <!-- Sección 2: Modos de Juego -->
+        <section id="modos">
+            <h2>Principales Modos de Juego</h2>
+            <p>Fortnite ofrece diferentes experiencias para todo tipo de jugadores:</p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Battle Royale</h3>
+                    <p>100 jugadores caen en una isla desde el Autobús de Batalla. El último jugador o escuadrón en pie gana la partida.</p>
+                </div>
+                <div class="card">
+                    <h3>Cero Construcción</h3>
+                    <p>Una variante del Battle Royale enfocada puramente en la puntería y el uso de coberturas del terreno, sin construcciones.</p>
+                </div>
+                <div class="card">
+                    <h3>Modo Creativo</h3>
+                    <p>Permite a los jugadores diseñar sus propios mapas, juegos de carreras, rompecabezas y arenas de combate personalizadas.</p>
+                </div>
+                <div class="card">
+                    <h3>Salvar el Mundo</h3>
+                    <p>El modo historia cooperativo original donde luchas contra hordas de monstruos junto a tus amigos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Plataformas -->
+        <section id="plataformas">
+            <h2>¿Dónde se puede jugar?</h2>
+            <p>Una de las mayores ventajas de Fortnite es que cuenta con <em>Juego Cruzado (Cross-play)</em>, lo que permite jugar con amigos sin importar qué consola o dispositivo utilicen:</p>
+            <ul>
+                <li><strong>PC y Mac</strong> (a través de Epic Games Store)</li>
+                <li><strong>Consolas:</strong> PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S y Nintendo Switch</li>
+                <li><strong>Dispositivos Móviles:</strong> Android y servicios de juego en la nube (Cloud Gaming)</li>
+            </ul>
+        </section>
+
+        <!-- Sección 4: Enlaces Exteriores -->
+        <section id="enlaces">
+            <h2>Enlaces y Recursos Oficiales</h2>
+            <p>Si deseas descargar el juego o mantenerte informado sobre los pases de batalla y eventos en vivo, visita sus sitios oficiales:</p>
+            <ul class="links-list">
+                <li><a href="https://www.fortnite.com" target="_blank" rel="noopener noreferrer">Sitio Web Oficial de Fortnite</a></li>
+                <li><a href="https://store.epicgames.com" target="_blank" rel="noopener noreferrer">Descargar en Epic Games Store</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2026 Página Informativa sobre Fortnite. Creada para evaluación académica.</p>
+    </footer>
+
+</body>
+</html>
